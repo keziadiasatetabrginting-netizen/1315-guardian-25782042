@@ -1,0 +1,20 @@
+npm_xyz: "042"
+syslog_server: 10.0.137.84
+
+guardian:
+  poll_interval: 15
+  max_heal_attempts: 3
+
+router_policy:
+  loopback:
+    name: Loopback42
+    ip: 10.42.42.1
+    mask: 255.255.255.255
+    description: PROTECTED_BY_GUARDIAN_042
+
+switch_policy:
+  critical_vlan:
+    id: 542
+    name: GUARDIAN_042
+
+
