@@ -1,0 +1,27 @@
+all:
+  vars:
+    ansible_user: Kezia
+    ansible_password: "123"
+    ansible_network_os: ios
+    ansible_connection: network_cli
+
+  children:
+    routers:
+      hosts:
+        R1:
+          ansible_host: 10.0.137.235
+
+    switches:
+      hosts:
+        CORE:
+          ansible_host: 10.0.137.75
+        S1:
+          ansible_host: 10.0.137.123
+        S2:
+          ansible_host: 10.0.137.219
+        S3:
+          ansible_host: 10.0.137.74
+        S4:
+          ansible_host: 10.0.137.122
+        S5:
+          ansible_host: 10.0.137.26
